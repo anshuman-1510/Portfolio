@@ -24,7 +24,7 @@ export default function Navbar() {
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
         <a href="#top" className="text-xl font-bold text-white">
-          Folio
+          Portfolio
         </a>
 
         <nav className="hidden items-center gap-8 md:flex">

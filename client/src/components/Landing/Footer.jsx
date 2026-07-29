@@ -4,9 +4,9 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
         <a href="#top" className="flex items-center gap-2 font-display text-paper">
           <span className="w-1.5 h-1.5 rounded-full bg-signal" />
-          Folio
+          Portfolio
         </a>
-        <p className="text-xs text-muted font-mono">© {new Date().getFullYear()} Folio. Built for people who make things.</p>
+        <p className="text-xs text-muted font-mono">© {new Date().getFullYear()} Portfolio. Built for people who make things.</p>
       </div>
     </footer>
   );
