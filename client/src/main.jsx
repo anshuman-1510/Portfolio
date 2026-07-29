@@ -1,3 +1,4 @@
+import { HelmetProvider } from "react-helmet-async";
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
@@ -9,14 +10,16 @@ import "./styles/index.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <ThemeProvider>
-      <AuthProvider>
-        <AuthModalProvider>
-          <BrowserRouter>
+  <ThemeProvider>
+    <AuthProvider>
+      <AuthModalProvider>
+        <BrowserRouter>
+          <HelmetProvider>
             <App />
-          </BrowserRouter>
-        </AuthModalProvider>
-      </AuthProvider>
-    </ThemeProvider>
-  </React.StrictMode>
+          </HelmetProvider>
+        </BrowserRouter>
+      </AuthModalProvider>
+    </AuthProvider>
+  </ThemeProvider>
+</React.StrictMode>
 );
