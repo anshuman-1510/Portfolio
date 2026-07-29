@@ -15,18 +15,17 @@ export default function LandingPage() {
 
   <meta
     name="description"
-    content="Create a beautiful developer portfolio with your own custom URL. Showcase projects, skills, experience and resume in minutes."
+    content="Create your professional portfolio in minutes. Showcase your skills, projects and experience with a beautiful portfolio website."
   />
 
   <meta
     name="keywords"
-    content="portfolio builder, developer portfolio, portfolio website, resume, web developer"
+    content="portfolio, portfolio builder, developer portfolio, resume website, personal website"
   />
 
   <meta name="author" content="Anshuman" />
 
-  <meta property="og:type" content="website" />
-
+  {/* Open Graph */}
   <meta
     property="og:title"
     content="Portfolio - Build Your Professional Portfolio"
@@ -34,13 +33,22 @@ export default function LandingPage() {
 
   <meta
     property="og:description"
-    content="Build, edit and publish your professional portfolio."
+    content="Create your professional portfolio in minutes."
   />
 
-  <meta property="og:image" content="/og-image.png" />
+  <meta property="og:type" content="website" />
 
-  <meta property="og:url" content="https://portfolio-1-client.vercel.app" />
+  <meta
+    property="og:url"
+    content="https://portfolio-1-client.vercel.app/"
+  />
 
+  <meta
+    property="og:image"
+    content="https://portfolio-1-client.vercel.app/og-image.png"
+  />
+
+  {/* Twitter */}
   <meta name="twitter:card" content="summary_large_image" />
 
   <meta
@@ -53,9 +61,17 @@ export default function LandingPage() {
     content="Create your professional portfolio in minutes."
   />
 
-  <meta name="twitter:image" content="/og-image.png" />
+  <meta
+    name="twitter:image"
+    content="https://portfolio-1-client.vercel.app/og-image.png"
+  />
 
-  <link rel="icon" href="/favicon.png" />
+  {/* Favicon */}
+  <link
+    rel="icon"
+    type="image/png"
+    href="https://portfolio-1-client.vercel.app/favicon.png"
+  />
 </Helmet>
 
       <div className="min-h-screen bg-ink text-paper font-body antialiased">
