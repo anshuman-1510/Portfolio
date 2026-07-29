@@ -37,7 +37,7 @@ export default function LandingPage() {
     content="Build, edit and publish your professional portfolio."
   />
 
-  <meta property="og:image" content="/og-image.png" />
+  <meta property="og:image" content="/ogimage.png" />
 
   <meta property="og:url" content="https://portfolio-1-client.vercel.app" />
 
@@ -53,7 +53,7 @@ export default function LandingPage() {
     content="Create your professional portfolio in minutes."
   />
 
-  <meta name="twitter:image" content="/og-image.png" />
+  <meta name="twitter:image" content="/ogimage.png" />
 
   <link rel="icon" href="/favicon.png" />
 </Helmet>
