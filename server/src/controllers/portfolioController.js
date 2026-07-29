@@ -1,4 +1,4 @@
-import { fileUrl } from "../middleware/upload.js";
+import { fileUrl } from "../middleware/cloudinaryUpload.js";
 import Portfolio from "../models/Portfolio.js";
 import User from "../models/User.js";
 import { asyncHandler } from "../utils/asyncHandler.js";

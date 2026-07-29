@@ -15,8 +15,7 @@ import {
   updateSkill
 } from "../controllers/portfolioController.js";
 import { requireAuth } from "../middleware/auth.js";
-import { upload } from "../middleware/upload.js";
-
+import upload from "../middleware/cloudinaryUpload.js";
 const router = Router();
 
 router.get("/public/:username", getPublicPortfolio);
