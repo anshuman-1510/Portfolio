@@ -6,7 +6,6 @@ import { useAuthModal } from "../../context/AuthModalContext";
 const links = [
   { label: "Features", href: "#features" },
   { label: "Templates", href: "#templates" },
-  { label: "Pricing", href: "#pricing" },
   { label: "About", href: "#about" },
 ];
 
