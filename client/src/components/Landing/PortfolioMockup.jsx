@@ -65,7 +65,7 @@ export default function PortfolioMockup() {
           <span className="w-2.5 h-2.5 rounded-full bg-white/15" />
           <div className="ml-3 flex-1 flex items-center gap-2 rounded-md bg-ink/60 border border-white/[0.06] px-3 py-1.5">
             <span className="w-1.5 h-1.5 rounded-full bg-live animate-pulse" />
-            <span className="font-mono text-[12px] text-muted truncate">yourportfolio.io/alexchen</span>
+            <span className="font-mono text-[12px] text-muted truncate">yourportfolio.io/anshuman</span>
           </div>
         </div>
 

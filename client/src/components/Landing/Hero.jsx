@@ -73,7 +73,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="mt-8 font-mono text-xs text-muted/70"
           >
-            No credit card required · Live in under 5 minutes
+            · Live in under 5 minutes
           </motion.p>
         </div>
 
