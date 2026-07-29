@@ -1,22 +1,22 @@
 import { motion } from "framer-motion";
 import { ArrowRight, PlayCircle } from "lucide-react";
-import { useNavigate } from "react-router-dom";
+import { useAuthModal } from "../../context/AuthModalContext";
 import PortfolioMockup from "./PortfolioMockup";
 
 export default function Hero() {
-  const navigate = useNavigate();
+  const { openModal } = useAuthModal();
 
   return (
-    <section id="top" className="relative pt-40 pb-24 px-6 overflow-hidden">
-      <div className="pointer-events-none absolute top-[-10%] left-1/2 -translate-x-1/2 w-[700px] h-[700px] rounded-full bg-signal/[0.08] blur-[120px]" />
+    <section id="top" className="relative overflow-hidden px-6 pb-24 pt-40">
+      <div className="pointer-events-none absolute left-1/2 top-[-10%] h-[700px] w-[700px] -translate-x-1/2 rounded-full bg-signal/[0.08] blur-[120px]" />
 
-      <div className="relative max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-2">
         <div>
           <motion.p
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="font-mono text-xs tracking-widest text-signal/90 uppercase mb-5"
+            className="mb-5 font-mono text-xs uppercase tracking-widest text-signal/90"
           >
             Your work, one URL away
           </motion.p>
@@ -25,7 +25,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.05 }}
-            className="font-display text-4xl sm:text-5xl lg:text-[3.4rem] leading-[1.08] tracking-tight text-paper"
+            className="font-display text-4xl leading-[1.08] tracking-tight text-paper sm:text-5xl lg:text-[3.4rem]"
           >
             Build your professional portfolio in minutes
           </motion.h1>
@@ -34,7 +34,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.15 }}
-            className="mt-6 text-lg text-muted max-w-lg leading-relaxed"
+            className="mt-6 max-w-lg text-lg leading-relaxed text-muted"
           >
             Create a beautiful personal portfolio without writing code.
             Showcase your projects, skills, education and experience —
@@ -48,8 +48,8 @@ export default function Hero() {
             className="mt-9 flex flex-wrap items-center gap-4"
           >
             <button
-              onClick={() => navigate("/auth")}
-              className="group inline-flex items-center gap-2 bg-paper text-ink font-medium rounded-lg px-6 py-3.5 hover:bg-white transition-colors"
+              onClick={() => openModal("signup")}
+              className="group inline-flex items-center gap-2 rounded-lg bg-paper px-6 py-3.5 font-medium text-ink transition-colors hover:bg-white"
             >
               Get Started
               <ArrowRight
@@ -60,7 +60,7 @@ export default function Hero() {
 
             <a
               href="#demo"
-              className="inline-flex items-center gap-2 text-paper/90 border border-white/10 hover:border-white/25 rounded-lg px-6 py-3.5 transition-colors"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/10 px-6 py-3.5 text-paper/90 transition-colors hover:border-white/25"
             >
               <PlayCircle size={17} />
               Explore Demo
@@ -71,7 +71,7 @@ export default function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.4 }}
-            className="mt-8 text-xs text-muted/70 font-mono"
+            className="mt-8 font-mono text-xs text-muted/70"
           >
             No credit card required · Live in under 5 minutes
           </motion.p>
@@ -90,5 +90,5 @@ export default function Hero() {
         </motion.div>
       </div>
     </section>
-  );
+     );
 }
